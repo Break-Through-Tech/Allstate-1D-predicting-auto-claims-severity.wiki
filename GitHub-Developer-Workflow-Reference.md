@@ -18,6 +18,7 @@ Cloning downloads a local copy of the GitHub repository to your computer, includ
 
 1. Open the GitHub repository in your web browser.
 2. Click **Code**.
+![alt](docs/Wiki-Guide-Images/github-workflow-ref/How-to-clone.png)
 3. Select **HTTPS** and copy the repository URL.
 4. Open **VS Code**.
 5. Open the Command Palette:
